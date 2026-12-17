@@ -33,8 +33,15 @@ These results are from the current experiment and should be interpreted in the c
 ## Limitations
 The model was evaluated on the PlantVillage dataset. Real-world images may produce different results, and predictions should not be treated as guaranteed agricultural diagnoses.
 
+## Part B — Plant Disease Risk Forecasting
+
+Part B continues this project on the same plant-disease topic. It forecasts tomorrow's late-blight disease risk from the previous 14 days of Lahore weather using RNN and LSTM models built from scratch, acting as an early warning: when risk is high, the farmer scouts the crop and uses this Part A system to confirm the disease from a leaf photo.
+
+- **Part B GitHub Repository:** https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm
+- **Part B Live Demo:** https://plant-disease-risk-forecasting-rnn.vercel.app
+
 ## Project Links
-- GitHub: [Add repository URL]
-- Live Demo: [Add Vercel URL when deployed]
+- GitHub: https://github.com/AsadJameel56/plant-disease-detection-dl
+- Live Demo: https://plant-disease-detection-dl.vercel.app
 - Presentation Video: [Add YouTube URL when available]
 - Project Report: [Add report link when available]
